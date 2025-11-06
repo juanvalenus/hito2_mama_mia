@@ -1,0 +1,11 @@
+
+
+const Footer = () => {
+  return (
+    <footer className="bg-dark text-white text-center p-3 mt4">
+        2021 - Pizzeria mama mia - Todos los derechos reservados
+    </footer>
+  )
+}
+
+export default Footer

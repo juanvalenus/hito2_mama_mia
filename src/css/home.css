@@ -1,0 +1,28 @@
+.pizza-container {
+  display: flex;
+  flex-wrap: wrap;               /* Permite pasar a otra fila */
+  justify-content: center;       /* Centra las tarjetas horizontalmente */
+  align-items: stretch;          /* Hace que todas tengan la misma altura */
+  gap: 1.5rem;                   /* Espacio entre las tarjetas */
+  padding: 2rem;
+}
+
+/* Cada tarjeta se comporta como un bloque flexible */
+.pizza-container .card {
+  flex: 1 1 260px;               /* Base de 260px, crece y encoge */
+  max-width: 300px;
+  min-height: 100%;
+}
+
+/* En pantallas pequeñas, las tarjetas ocupan toda la fila */
+@media (max-width: 768px) {
+  .pizza-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .pizza-container .card {
+    max-width: 100%;
+  }
+}
