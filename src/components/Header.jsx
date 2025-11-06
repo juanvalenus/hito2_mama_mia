@@ -1,8 +1,11 @@
+//header
+import headerImg from "../assets/img/Header.jpg";
+
 const Header = () => {
   return (
     <header
       style={{
-        backgroundImage: 'url("./assets/img/Header.jpg")',
+        backgroundImage: `url(${headerImg})`,
         padding: "2rem",
         color: "white",
         textAlign: "center",
@@ -15,3 +18,5 @@ const Header = () => {
 };
 
 export default Header;
+
+

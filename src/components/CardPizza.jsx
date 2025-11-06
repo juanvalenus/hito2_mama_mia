@@ -1,5 +1,5 @@
 // components/CardPizza.jsx
-import "../css/style.css"
+import "../assets/css/style.css"
 
 const CardPizza = ({ name, price, ingredients, img }) => {
   return (

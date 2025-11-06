@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "../css/style.css"
+import "../assets/css/style.css"
 
 function Register() {
   const [email, setEmail] = useState("");

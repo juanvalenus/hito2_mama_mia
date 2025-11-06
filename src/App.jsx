@@ -1,25 +1,34 @@
 import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
-import Footer from "./components/Footer";
-import Register from "./components/Register";
 import Login from "./components/Login";
+import Register from "./components/Register";
+import Footer from "./components/Footer";
+import "./assets/css/style.css";
 
 function App() {
-  const [view, setView] = useState("home"); // "home", "register" o "login"
+  const [view, setView] = useState("home");
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  const handleLogout = () => {
+    setIsAuthenticated(false);
+    setView("home");
+  };
 
   return (
-    <div>
-      <Navbar />
-      <nav>
-        <button onClick={() => setView("home")}>Inicio</button>
-        <button onClick={() => setView("register")}>Registro</button>
-        <button onClick={() => setView("login")}>Login</button>
-      </nav>
-      
-      {view === "home" && <Home />}
-      {view === "register" && <Register />}
-      {view === "login" && <Login />}
+    <div className="App">
+      <Navbar
+        isAuthenticated={isAuthenticated}
+        setView={setView}
+        handleLogout={handleLogout}
+      />
+
+      {/* 🔹 Renderiza solo la vista seleccionada */}
+      <main className="container my-4">
+        {view === "home" && <Home />}
+        {view === "login" && <Login />}
+        {view === "register" && <Register />}
+      </main>
 
       <Footer />
     </div>
@@ -27,4 +36,5 @@ function App() {
 }
 
 export default App;
+
 

@@ -1,7 +1,7 @@
 // components/Home.jsx
 import Header from "./Header";
 import CardPizza from "./CardPizza";
-import "../css/home.css"; // 🔹 Importa el nuevo CSS
+import "../assets/css/home.css"; // 🔹 Importa el nuevo CSS
 
 const pizzas = [
   {
